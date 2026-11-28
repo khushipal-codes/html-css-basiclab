@@ -1,0 +1,45 @@
+<mxfile host="app.diagrams.net" modified="2026-11-28T05:45:00.000Z" version="27.0.0">
+  <diagram id="browserflow1" name="browser_flow">
+    <mxGraphModel dx="600" dy="400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="flowTitle" value="How a browser turns an address into a painted page" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="527" y="30" width="600" height="40" as="geometry"/></mxCell>
+        <mxCell id="flowBox1" value="User types the address (example.com)" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="627" y="110" width="400" height="56" as="geometry"/></mxCell>
+        <mxCell id="flowBox2" value="Browser sends a request" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="627" y="230" width="400" height="56" as="geometry"/></mxCell>
+        <mxCell id="flowBox3" value="Server sends the HTML file" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="627" y="350" width="400" height="56" as="geometry"/></mxCell>
+        <mxCell id="flowBox4" value="Browser builds the DOM" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="627" y="470" width="400" height="56" as="geometry"/></mxCell>
+        <mxCell id="flowBox5" value="Browser gets the CSS file" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="627" y="590" width="400" height="56" as="geometry"/></mxCell>
+        <mxCell id="flowBox6" value="Browser paints the page" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="627" y="710" width="400" height="56" as="geometry"/></mxCell>
+        <mxCell id="flowArrow1" value="1. web address" style="html=1;endArrow=classic;endFill=1;" edge="1" parent="1"><mxGeometry as="geometry"><mxPoint x="827" y="166" as="sourcePoint"/><mxPoint x="827" y="230" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="flowArrow2" value="2. HTTP request" style="html=1;endArrow=classic;endFill=1;" edge="1" parent="1"><mxGeometry as="geometry"><mxPoint x="827" y="286" as="sourcePoint"/><mxPoint x="827" y="350" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="flowArrow3" value="3. HTML file" style="html=1;endArrow=classic;endFill=1;" edge="1" parent="1"><mxGeometry as="geometry"><mxPoint x="827" y="406" as="sourcePoint"/><mxPoint x="827" y="470" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="flowArrow4" value="4. CSS file" style="html=1;endArrow=classic;endFill=1;" edge="1" parent="1"><mxGeometry as="geometry"><mxPoint x="827" y="526" as="sourcePoint"/><mxPoint x="827" y="590" as="targetPoint"/></mxGeometry></mxCell>
+        <mxCell id="flowArrow5" value="5. DOM + CSS" style="html=1;endArrow=classic;endFill=1;" edge="1" parent="1"><mxGeometry as="geometry"><mxPoint x="827" y="646" as="sourcePoint"/><mxPoint x="827" y="710" as="targetPoint"/></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="frontback1" name="Front and Back">
+    <mxGraphModel dx="600" dy="400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="fbTitle" value="Front and Back - Tuition Class Website" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="527" y="30" width="600" height="40" as="geometry"/></mxCell>
+        <mxCell id="feBox" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1"><mxGeometry x="120" y="110" width="640" height="640" as="geometry"/></mxCell>
+        <mxCell id="feHeader" value="Front-end" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="120" y="110" width="640" height="50" as="geometry"/></mxCell>
+        <mxCell id="fe1" value="Enquiry form" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="160" y="190" width="560" height="80" as="geometry"/></mxCell>
+        <mxCell id="fe2" value="Class schedule page" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="160" y="290" width="560" height="80" as="geometry"/></mxCell>
+        <mxCell id="fe3" value="Fee payment page" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="160" y="390" width="560" height="80" as="geometry"/></mxCell>
+        <mxCell id="fe4" value="Student login" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="160" y="490" width="560" height="80" as="geometry"/></mxCell>
+        <mxCell id="fe5" value="Course list page" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="160" y="590" width="560" height="80" as="geometry"/></mxCell>
+        <mxCell id="beBox" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1"><mxGeometry x="894" y="110" width="640" height="640" as="geometry"/></mxCell>
+        <mxCell id="beHeader" value="Back-end" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="894" y="110" width="640" height="50" as="geometry"/></mxCell>
+        <mxCell id="be1" value="Student records" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="934" y="190" width="560" height="80" as="geometry"/></mxCell>
+        <mxCell id="be2" value="Fee records" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="934" y="290" width="560" height="80" as="geometry"/></mxCell>
+        <mxCell id="be3" value="Attendance records" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="934" y="390" width="560" height="80" as="geometry"/></mxCell>
+        <mxCell id="be4" value="Timetable data" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="934" y="490" width="560" height="80" as="geometry"/></mxCell>
+        <mxCell id="be5" value="Enquiry messages" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="934" y="590" width="560" height="80" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
