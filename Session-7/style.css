@@ -1,0 +1,143 @@
+body {
+  font-family: Georgia, 'Times New Roman', sans-serif;
+  background-color: #F5EFE0;
+  color: #3E2723;
+  margin: 0;
+  padding: 20px;
+}
+header {
+  background-color: #4A3728;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  margin: 0;
+}
+nav {
+  display: flex;
+  gap: 16px;
+}
+nav a {
+  color: ivory;
+  text-decoration: none;
+}
+h1 {
+  color: ivory;
+  text-align: center;
+  letter-spacing: 3px;
+}
+h2 {
+  color: rgb(139, 69, 19);
+}
+p {
+  color: #3E2723;
+  line-height: 1.6;
+}
+.highlight {
+  background-color: #E8DCC4;
+  border-left: 4px solid #8B4513;
+  padding: 12px;
+}
+#contact {
+  background-color: #FFF8E7;
+  border: 3px double #8B4513;
+  padding: 15px;
+}
+h1, h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+footer p {
+  text-align: center;
+  color: #6D4C41;
+  font-size: 14px;
+  font-style: italic;
+}
+main {
+  min-height: 1500px;
+}
+.passes {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 16px;
+}
+.pass {
+  width: 220px;
+  padding: 16px;
+  border: 2px solid #8B4513;
+  box-sizing: border-box;
+  position: relative;
+  background-color: #FFF8E7;
+}
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: rgb(139, 69, 19);
+}
+.register-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #8B4513;
+  color: ivory;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: #8B4513;
+  color: ivory;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+.schedule {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+}
+.slot {
+  flex: 1;
+  background-color: #FFF8E7;
+  border: 2px solid #8B4513;
+  padding: 12px;
+}
+.slot:first-child {
+  flex: 2;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 100px);
+  gap: 10px;
+}
+.tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: ivory;
+}
+.tile:nth-child(5n+1) {
+  background-color: #4A3728;
+}
+.tile:nth-child(5n+2) {
+  background-color: #8B4513;
+}
+.tile:nth-child(5n+3) {
+  background-color: #6D4C41;
+}
+.tile:nth-child(5n+4) {
+  background-color: #E8DCC4;
+  color: #3E2723;
+}
+.tile:nth-child(5n+5) {
+  background-color: #FFF8E7;
+  color: #3E2723;
+}
