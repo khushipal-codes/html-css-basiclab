@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StayFinder - Find Your PG</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<link rel="stylesheet" href="custom.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
+<a class="navbar-brand" href="#">StayFinder</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Listings</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="container">
+<h2 class="display-6 fw-bold text-center">Find Your Perfect PG</h2>
+<p class="lead">StayFinder helps students and working people find the perfect paying guest home near their college or office. Browse verified PG listings with real rents and clear details about sharing, food and facilities, then contact the owner directly and move in with confidence.</p>
+<div id="pgCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#pgCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+<button type="button" data-bs-target="#pgCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+<button type="button" data-bs-target="#pgCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+</div>
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="slide1.jpg" class="d-block w-100" alt="Bright PG room">
+<div class="carousel-caption d-none d-md-block">
+<h5>Bright, Clean Rooms</h5>
+<p>Comfortable rooms with natural light and fresh air.</p>
+</div>
+</div>
+<div class="carousel-item">
+<img src="slide2.jpg" class="d-block w-100" alt="PG building exterior">
+<div class="carousel-caption d-none d-md-block">
+<h5>Safe Neighbourhoods</h5>
+<p>PG homes in safe, well-connected areas of the city.</p>
+</div>
+</div>
+<div class="carousel-item">
+<img src="slide3.jpg" class="d-block w-100" alt="PG common area">
+<div class="carousel-caption d-none d-md-block">
+<h5>Friendly Common Areas</h5>
+<p>Shared spaces to study, eat and relax with friends.</p>
+</div>
+</div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#pgCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+<span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#pgCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon" aria-hidden="true"></span>
+<span class="visually-hidden">Next</span>
+</button>
+</div>
+<div class="row">
+<div class="col-md-3">
+<h3>Filters</h3>
+<p>City</p>
+<p>Rent range</p>
+<p>Gender</p>
+<p>Sharing</p>
+</div>
+<div class="col-md-9 py-4">
+<div class="row">
+<div class="col-12 col-sm-6 col-lg-4">
+<div class="card mb-3">
+<img src="room.jpg" class="card-img-top" alt="Room at Sunrise PG">
+<div class="card-body">
+<h5 class="card-title">Sunrise PG</h5>
+<p class="card-text text-muted">Ahmedabad</p>
+<p class="card-text text-success">₹6,500 per month</p>
+<a href="#" class="btn btn-primary">View</a>
+</div>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+<div class="card mb-3">
+<img src="room.jpg" class="card-img-top" alt="Room at Green Valley PG">
+<div class="card-body">
+<h5 class="card-title">Green Valley PG</h5>
+<p class="card-text text-muted">Vadodara</p>
+<p class="card-text text-success">₹5,000 per month</p>
+<a href="#" class="btn btn-primary">View</a>
+</div>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+<div class="card mb-3">
+<img src="room.jpg" class="card-img-top" alt="Room at Lakeview PG">
+<div class="card-body">
+<h5 class="card-title">Lakeview PG</h5>
+<p class="card-text text-muted">Ahmedabad</p>
+<p class="card-text text-success">₹8,000 per month</p>
+<a href="#" class="btn btn-primary">View</a>
+</div>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+<div class="card mb-3">
+<img src="room.jpg" class="card-img-top" alt="Room at Sunrise Residency">
+<div class="card-body">
+<h5 class="card-title">Sunrise Residency</h5>
+<p class="card-text text-muted">Gandhinagar</p>
+<p class="card-text text-success">₹7,200 per month</p>
+<a href="#" class="btn btn-primary">View</a>
+</div>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+<div class="card mb-3">
+<img src="room.jpg" class="card-img-top" alt="Room at Comfort Stay PG">
+<div class="card-body">
+<h5 class="card-title">Comfort Stay PG</h5>
+<p class="card-text text-muted">Ahmedabad</p>
+<p class="card-text text-success">₹4,500 per month</p>
+<a href="#" class="btn btn-primary">View</a>
+</div>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-4">
+<div class="card mb-3">
+<img src="room.jpg" class="card-img-top" alt="Room at Royal Nest PG">
+<div class="card-body">
+<h5 class="card-title">Royal Nest PG</h5>
+<p class="card-text text-muted">Vadodara</p>
+<p class="card-text text-success">₹11,000 per month</p>
+<a href="#" class="btn btn-primary">View</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-center">Enquire Now</h2>
+<form class="p-4 bg-light">
+<div class="mb-3">
+<label for="enquiryName" class="form-label">Name</label>
+<input type="text" class="form-control" id="enquiryName">
+</div>
+<div class="mb-3">
+<label for="enquiryEmail" class="form-label">Email</label>
+<input type="email" class="form-control" id="enquiryEmail" required>
+</div>
+<div class="mb-3">
+<label for="enquiryCity" class="form-label">City</label>
+<select class="form-select" id="enquiryCity">
+<option>Ahmedabad</option>
+<option>Vadodara</option>
+<option>Gandhinagar</option>
+<option>Surat</option>
+</select>
+</div>
+<div class="mb-3 form-check">
+<input type="checkbox" class="form-check-input" id="agreeCheck">
+<label class="form-check-label" for="agreeCheck">I agree to be contacted</label>
+</div>
+<button type="submit" class="btn btn-primary">Submit</button>
+</form>
+</div>
+<footer class="site-footer">
+<div class="container">
+<div class="row">
+<div class="col-md-4 text-center">
+<h5>About</h5>
+<p>StayFinder helps you find a safe PG near your college or office.</p>
+<p>Verified listings with real rents and clear details.</p>
+</div>
+<div class="col-md-4 text-center">
+<h5>Areas</h5>
+<p>Ahmedabad, Vadodara and Gandhinagar.</p>
+<p>New areas are added every month.</p>
+</div>
+<div class="col-md-4 text-center">
+<h5>Contact</h5>
+<p>Email: hello@stayfinder.example</p>
+<p>Phone: 98765 43210</p>
+</div>
+</div>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
