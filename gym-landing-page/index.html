@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FitZone Gym - Get Fit, Stay Strong</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
+<a class="navbar-brand" href="#">FitZone Gym</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="#plans">Plans</a></li>
+<li class="nav-item"><a class="nav-link" href="#timetable">Timetable</a></li>
+<li class="nav-item"><a class="nav-link" href="#enquiry">Enquiry</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<section class="hero">
+<div class="container">
+<h1>Get Fit, Stay Strong</h1>
+<p>Join FitZone Gym today and train with expert coaches, modern equipment and flexible plans that fit your busy life and your fitness goals.</p>
+<a href="#plans" class="btn btn-warning btn-lg">View Plans</a>
+</div>
+</section>
+<section id="plans" class="py-5">
+<div class="container">
+<h2 class="text-center mb-4">Our Plans</h2>
+<div class="row g-4">
+<div class="col-md-4">
+<div class="card h-100">
+<div class="card-body">
+<h5 class="card-title">Monthly</h5>
+<h3>₹1,500</h3>
+<ul>
+<li>Gym floor access</li>
+<li>Locker facility</li>
+<li>1 group class per week</li>
+<li>Basic diet chart</li>
+</ul>
+<a href="#enquiry" class="btn btn-primary">Choose Monthly</a>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card h-100 border-danger border-3">
+<div class="card-body">
+<h5 class="card-title">Quarterly <span class="badge bg-danger">Best value</span></h5>
+<h3>₹4,000</h3>
+<ul>
+<li>Everything in Monthly</li>
+<li>Unlimited group classes</li>
+<li>1 trainer session / month</li>
+<li>Diet + workout plan</li>
+</ul>
+<a href="#enquiry" class="btn btn-primary">Choose Quarterly</a>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card h-100">
+<div class="card-body">
+<h5 class="card-title">Yearly</h5>
+<h3>₹14,000</h3>
+<ul>
+<li>Everything in Quarterly</li>
+<li>2 trainer sessions / month</li>
+<li>Free gym merchandise</li>
+<li>Priority support</li>
+</ul>
+<a href="#enquiry" class="btn btn-primary">Choose Yearly</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="timetable" class="py-5 bg-light">
+<div class="container">
+<h2 class="text-center mb-4">Class Timetable</h2>
+<table class="timetable-table">
+<thead>
+<tr>
+<th>Class</th>
+<th>Day</th>
+<th>Time</th>
+<th>Trainer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yoga</td>
+<td>Mon</td>
+<td>7 AM</td>
+<td>Anita</td>
+</tr>
+<tr>
+<td>Cardio</td>
+<td>Tue</td>
+<td>8 AM</td>
+<td>Rohit</td>
+</tr>
+<tr>
+<td>Weights</td>
+<td>Wed</td>
+<td>6 PM</td>
+<td>Vikram</td>
+</tr>
+<tr>
+<td>Zumba</td>
+<td>Thu</td>
+<td>7 AM</td>
+<td>Priya</td>
+</tr>
+<tr>
+<td>Boxing</td>
+<td>Fri</td>
+<td>6 PM</td>
+<td>Arjun</td>
+</tr>
+<tr>
+<td>Yoga</td>
+<td>Sat</td>
+<td>8 AM</td>
+<td>Anita</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="enquiry" class="py-5">
+<div class="container">
+<h2 class="text-center mb-4">Enquire Now</h2>
+<form>
+<div class="mb-3">
+<label for="enquiryName" class="form-label">Name</label>
+<input type="text" class="form-control" id="enquiryName">
+</div>
+<div class="mb-3">
+<label for="enquiryEmail" class="form-label">Email</label>
+<input type="email" class="form-control" id="enquiryEmail" required>
+</div>
+<div class="mb-3">
+<label for="enquiryPlan" class="form-label">Plan</label>
+<select class="form-select" id="enquiryPlan">
+<option>Monthly - ₹1,500</option>
+<option>Quarterly - ₹4,000</option>
+<option>Yearly - ₹14,000</option>
+</select>
+</div>
+<div class="mb-3">
+<label for="enquiryMessage" class="form-label">Message</label>
+<textarea class="form-control" id="enquiryMessage" rows="4"></textarea>
+</div>
+<button type="submit" class="btn btn-primary">Submit</button>
+</form>
+</div>
+</section>
+<footer class="gym-footer">
+<div class="container text-center">
+<p>FitZone Gym — Train hard, stay strong.</p>
+<p>© 2026 FitZone Gym. All rights reserved.</p>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
